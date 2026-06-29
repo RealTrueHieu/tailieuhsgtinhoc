@@ -1,0 +1,5 @@
+s = input()
+z = input()
+r = input()
+f = r.replace(s,z)
+print(f)

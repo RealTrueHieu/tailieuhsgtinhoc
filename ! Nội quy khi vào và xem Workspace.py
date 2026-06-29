@@ -1,0 +1,7 @@
+print("Kho bài tập HSG Tin học của TrueHieu")
+print("1. Chỉ đc Share trong phạm vi cô Huyền Tin học cho phép")
+print("2. Code trong này Leak ra cx ko sao nhưng vấn đề là CẤM LEAK ĐỀ BÀI ĐI CÙNG KHÔNG ĂN SHIT ĐẤY")
+print("3. Code trong này có thể bị thiếu 1 vài bài Main, nếu thấy thì có thể bổ sung")
+print("4. Thư mục TEP là để lưu trữ các bài tập cần sử dụng tệp để chạy")
+print("5. NHẮC LẠI CẤM LEAK NGOẠI TRỪ ĐC CÔ HUYỀN CHO PHÉP")
+print("Nhớ đấy")
